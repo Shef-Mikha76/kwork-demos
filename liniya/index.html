@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>концепт · Сайт-визитка студии интерьера «Линия»</title>
+<meta name="description" content="Концепт сайта-визитки для портфолио: студия интерьера. Вымышленный бренд.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-bar"><b>концепт</b> учебная работа для портфолио<span class="long"> · бренд вымышленный, проекты и тексты — образец</span></div>
+<header class="nav" id="nav"><div class="wrap nav__in">
+  <a class="logo" href="#top">Линия<span>.</span></a>
+  <nav id="menu"><a href="#about">О студии</a><a href="#services">Услуги</a><a href="#works">Проекты</a><a href="#process">Этапы</a><a href="#contacts">Контакты</a></nav>
+  <button class="burger" aria-label="Меню" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero__in">
+  <div>
+    <p class="eyebrow">Студия интерьерного дизайна · концепт</p>
+    <h1>Дом, в котором<br><em>хочется жить</em></h1>
+    <p class="lead">Проектируем спокойные и функциональные интерьеры: от планировки до комплектации.</p>
+    <a class="btn" href="#contacts">Обсудить проект</a>
+  </div>
+  <div class="art" aria-hidden="true">
+    <div class="art__a"></div><div class="art__b"></div><div class="art__c"></div>
+    <span class="art__cap">иллюстрация · концепт</span>
+  </div>
+</div></section>
+
+<section class="sec" id="about"><div class="wrap two">
+  <h2>О студии</h2>
+  <div class="txt">
+    <p>Мы работаем с квартирами и частными домами. Начинаем с вопросов о том, как вы живёте, и только потом рисуем план и подбираем материалы.</p>
+    <p>Текст-образец: в рабочей версии здесь будет реальный рассказ о команде, опыте и подходе — без выдуманных цифр.</p>
+    <ul class="facts"><li><b>Планировка</b><span>удобная в повседневной жизни</span></li><li><b>Материалы</b><span>с учётом бюджета</span></li><li><b>Авторский надзор</b><span>по запросу</span></li></ul>
+  </div>
+</div></section>
+
+<section class="sec sec--sand" id="services"><div class="wrap">
+  <h2>Услуги</h2>
+  <div class="svc">
+    <article><span>01</span><h3>Планировочное решение</h3><p>Расстановка мебели и зонирование под ваш сценарий жизни.</p></article>
+    <article><span>02</span><h3>Дизайн-проект</h3><p>Концепция, 3D-визуализации, чертежи для строителей.</p></article>
+    <article><span>03</span><h3>Комплектация</h3><p>Подбор мебели, света и отделки по согласованной смете.</p></article>
+    <article><span>04</span><h3>Авторский надзор</h3><p>Выезды на объект и контроль соответствия проекту.</p></article>
+  </div>
+</div></section>
+
+<section class="sec" id="works"><div class="wrap">
+  <h2>Проекты</h2>
+  <p class="sub">Три плитки-образца показывают, как оформляется портфолио. Реальные работы подставляются по мере появления.</p>
+  <div class="works">
+    <figure class="w w1"><div></div><figcaption>Квартира-студия · пример · концепт</figcaption></figure>
+    <figure class="w w2"><div></div><figcaption>Загородный дом · пример · концепт</figcaption></figure>
+    <figure class="w w3"><div></div><figcaption>Кабинет · пример · концепт</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec sec--sand" id="process"><div class="wrap">
+  <h2>Этапы работы</h2>
+  <ol class="proc"><li><b>Знакомство</b><span>Бриф и замеры</span></li><li><b>Концепция</b><span>Стиль и планировка</span></li><li><b>Проект</b><span>Чертежи и визуализации</span></li><li><b>Реализация</b><span>Комплектация и надзор</span></li></ol>
+</div></section>
+
+<section class="sec dark" id="contacts"><div class="wrap two">
+  <div><h2>Контакты</h2><p class="mutl">Расскажите о задаче — вернёмся с предложением. Контакты ниже — шаблонные, не настоящие.</p>
+    <ul class="cont"><li>Телефон: +7 000 000-00-00 (концепт)</li><li>Почта: hello@example.com (концепт)</li><li>Адрес: г. Пример, ул. Образцовая, 1 (концепт)</li></ul></div>
+  <form id="f" novalidate>
+    <label>Имя<input name="n" placeholder="Ваше имя"></label>
+    <label>Контакт<input name="c" placeholder="Телефон или почта"></label>
+    <label>Задача<textarea name="t" rows="3" placeholder="Кратко опишите, что нужно"></textarea></label>
+    <button class="btn" type="submit">Отправить</button>
+    <p id="msg" class="msg"></p>
+  </form>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap foot__in"><span>© Концепт-страница «Линия» · вымышленный бренд</span><span>Концепт для портфолио</span></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
