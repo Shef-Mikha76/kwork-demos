@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>концепт · Каталог керамики «Глина и свет»</title>
+<meta name="description" content="Концепт небольшого каталога для портфолио: фильтр, поиск, сортировка, карточка товара. Вымышленный магазин.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-bar"><b>концепт</b> учебная работа для портфолио<span class="long"> · магазин вымышленный, товары и цены — образец</span></div>
+<header class="top"><div class="wrap top__in">
+  <a class="logo" href="#">Глина<i>&amp;</i>свет</a>
+  <div class="search"><input id="q" type="search" placeholder="Поиск по каталогу" aria-label="Поиск"></div>
+  <button class="cart" id="cartBtn" aria-label="Корзина">Корзина <b id="cnt">0</b></button>
+</div></header>
+
+<main class="wrap">
+  <section class="intro">
+    <p class="eyebrow">Керамика ручной работы · концепт</p>
+    <h1>Посуда и декор для дома</h1>
+    <p>Небольшой каталог-образец: фильтры, поиск, сортировка и карточка товара. Товары и цены вымышленные.</p>
+  </section>
+
+  <section class="tools">
+    <div class="chips" id="chips"></div>
+    <label class="sort">Сортировка
+      <select id="sort"><option value="def">По умолчанию</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option></select>
+    </label>
+  </section>
+  <p class="found" id="found"></p>
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <p class="empty" id="empty" hidden>Ничего не найдено. Измените запрос или фильтр.</p>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal__box" role="dialog" aria-modal="true">
+    <button class="modal__x" id="mx" aria-label="Закрыть">×</button>
+    <div class="modal__art" id="mArt"></div>
+    <div class="modal__txt">
+      <span class="badge">концепт-товар</span>
+      <h2 id="mName"></h2><p class="mcat" id="mCat"></p>
+      <p id="mDesc"></p>
+      <dl id="mSpec"></dl>
+      <div class="buy"><b id="mPrice"></b><button class="btn" id="mAdd">В корзину</button></div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<footer class="foot"><div class="wrap foot__in"><span>© Концепт-каталог «Глина и свет» · вымышленный магазин</span><span>Концепт для портфолио</span></div></footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>концепт · Макет лендинга онлайн-школы «Слово»</title>
+<!-- Шрифты Google Fonts: чтобы макет выглядел одинаково на любом компьютере и при импорте в Figma (html.to.design). Если сети нет — используются локально установленные шрифты с теми же именами. -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400..800&family=Golos+Text:wght@400..700&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16213e;--mut:#5d6785;--y:#ffd23f;--b:#3a57e8;--bl:#eef1ff;--p:#ff6b8b;--g:#2ec27e;--line:#e4e8f6}
+*{box-sizing:border-box}body{margin:0;padding-top:32px;font-family:Onest,Inter,"Golos Text",sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+.bar{position:fixed;top:0;left:0;right:0;height:32px;z-index:9;background:#16213e;color:#ffe08a;display:flex;align-items:center;justify-content:center;gap:8px;font-size:12.5px;text-align:center;padding:0 8px}.bar b{background:var(--y);color:#16213e;border-radius:4px;padding:1px 7px}
+.w{max-width:1200px;margin:0 auto;padding:0 32px}
+nav{display:flex;align-items:center;height:76px;gap:30px}.logo{font:800 26px Onest;display:flex;gap:8px;align-items:center}.logo i{width:30px;height:30px;border-radius:9px;background:var(--b);display:grid;place-items:center;color:#fff;font-style:normal;font-size:17px}
+nav a{color:var(--mut);font-size:15px}nav .sp{margin-left:auto}.btn{display:inline-block;background:var(--b);color:#fff;font-weight:700;border-radius:14px;padding:14px 26px;font-size:16px}.btn.y{background:var(--y);color:var(--ink)}.btn.o{background:#fff;color:var(--b);box-shadow:inset 0 0 0 2px var(--b)}.btn.s{padding:10px 20px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:36px 0 70px}
+.chip{display:inline-block;background:var(--bl);color:var(--b);font-weight:700;font-size:13px;border-radius:99px;padding:7px 14px}
+h1{font-size:62px;line-height:1.02;letter-spacing:-2px;margin:18px 0}h1 mark{background:var(--y);padding:0 10px;border-radius:12px;color:var(--ink)}
+.lead{font-size:20px;color:var(--mut);max-width:520px}.cta{display:flex;gap:12px;margin:30px 0 22px}.mini{display:flex;gap:22px;color:var(--mut);font-size:14px}.mini span:before{content:"✓ ";color:var(--g);font-weight:800}
+.art{position:relative;height:460px}.card{position:absolute;background:#fff;border-radius:22px;box-shadow:0 24px 50px -20px rgba(58,87,232,.35);padding:18px}
+.blobb{position:absolute;inset:20px 0 0 40px;border-radius:44% 56% 52% 48%/48% 44% 56% 52%;background:var(--b)}
+.a1{left:0;top:40px;width:230px}.a1 b{display:block;font-size:34px}.a1 small{color:var(--mut)}.a2{right:0;top:0;width:210px}.a3{left:60px;bottom:0;width:300px}
+.lines i{display:block;height:9px;border-radius:5px;background:var(--line);margin:8px 0}.lines i:nth-child(2){width:70%}.lines i:nth-child(3){width:45%}
+.av{display:flex}.av span{width:34px;height:34px;border-radius:50%;border:3px solid #fff;margin-left:-8px;background:var(--p)}.av span:nth-child(2){background:var(--y)}.av span:nth-child(3){background:var(--g)}.av span:first-child{margin:0}
+.big{width:220px;height:220px;border-radius:50%;background:var(--y);position:absolute;left:120px;top:90px;display:grid;place-items:center;font-size:120px;color:var(--b);font-weight:900}
+.sec{padding:80px 0}.bl{background:var(--bl)}h2{font-size:42px;letter-spacing:-1px;margin:0 0 12px}.sub{color:var(--mut);font-size:18px;margin:0 0 40px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.f{background:#fff;border-radius:24px;padding:28px;border:1px solid var(--line)}.f .e{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;background:var(--bl);margin-bottom:18px}.f h3{margin:0 0 6px;font-size:21px}.f p{margin:0;color:var(--mut)}
+.prog{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.pr{border-radius:26px;padding:30px;color:#fff;position:relative;overflow:hidden}.pr:after{content:"";position:absolute;right:-40px;bottom:-40px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.15)}
+.pr.a{background:var(--b)}.pr.b{background:#16213e}.pr.c{background:var(--p)}.pr h3{font-size:26px;margin:10px 0}.pr .t{background:rgba(255,255,255,.2);border-radius:99px;padding:5px 12px;font-size:13px;font-weight:700}.pr p{opacity:.9;margin:0 0 22px}.pr b{font-size:24px}
+.st{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}.st div{counter-increment:s;position:relative;padding-top:58px}.st div:before{content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:14px;background:var(--y);display:grid;place-items:center;font-weight:900;font-size:20px}.st h3{margin:0 0 4px}.st p{margin:0;color:var(--mut)}
+.ph{border:2px dashed #b9c2e8;border-radius:24px;background:#fff;padding:34px;text-align:center;color:var(--mut)}
+.cta2{background:var(--b);border-radius:36px;padding:56px;color:#fff;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;margin:20px 0 80px}.cta2 h2{color:#fff}.cta2 p{margin:0;opacity:.9;font-size:18px}.cta2 .btn{justify-self:end}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mut);font-size:14px}footer .w{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:900px){.w{padding:0 20px}nav a:not(.btn){display:none}.hero,.cta2{grid-template-columns:1fr}h1{font-size:40px;letter-spacing:-1px}h2{font-size:30px}.g3,.prog{grid-template-columns:1fr}.g4,.st{grid-template-columns:1fr 1fr}.art{height:330px;overflow:hidden}.blobb{inset:10px 0 0 70px}.big{left:100px;top:50px;width:170px;height:170px;font-size:90px}.a1{width:150px;left:0;top:20px;padding:12px}.a1 b{font-size:24px}.a2{width:150px;right:0;top:0;padding:12px}.a3{left:20px;width:210px;bottom:0;padding:12px}.cta{flex-wrap:wrap}.mini{flex-wrap:wrap;gap:8px 18px}.cta2{padding:30px;border-radius:26px}.cta2 .btn{justify-self:start}.sec{padding:52px 0}.bar .l{display:none}}
+@media(max-width:520px){.g4,.st{grid-template-columns:1fr}}
+a{text-decoration:none}
+
+.burger{display:none;flex:none;width:42px;height:42px;border-radius:10px;border:1px solid rgba(0,0,0,.14);background:#fff;font-size:20px;line-height:1;cursor:pointer;color:inherit}
+.mnav{display:none;flex-direction:column;gap:2px;padding:6px 0 14px}.mnav.open{display:flex}.mnav a{padding:10px 4px;border-bottom:1px solid rgba(0,0,0,.08);font-size:16px}
+.faq details{border-bottom:1px solid rgba(0,0,0,.1);padding:16px 0}.faq summary{cursor:pointer;font-weight:700;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";font-size:22px;line-height:1}.faq details[open] summary:after{content:"–"}.faq p{margin:10px 0 0;opacity:.75}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);background:#111;color:#fff;border-radius:12px;padding:11px 18px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:20}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:900px){.burger{display:block}}
+html{scroll-behavior:smooth}
+
+.btn,.logo,.cartb{white-space:nowrap}
+@media(max-width:900px){nav{gap:10px!important}nav .btn.s{margin-left:auto}header .w{gap:10px}}
+</style></head><body>
+<div class="bar"><b>концепт</b> макет для портфолио<span class="l"> · школа вымышленная, тексты и цены — образец</span></div>
+<div class="w"><nav><div class="logo"><i>С</i>Слово</div><a class="sp" href="#programs">Программы</a><a href="#how">Как учим</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a><a class="btn s" href="#signup">Пробный урок</a><button class="burger" type="button" aria-label="Меню" aria-expanded="false" data-burger>☰</button></nav><div class="mnav" id="mnav"><a href="#programs">Программы</a><a href="#how">Как учим</a><a href="#prices">Цены</a><a href="#faq">Вопросы</a></div>
+<section class="hero"><div><span class="chip">Онлайн-школа английского · концепт</span>
+<h1>Заговорите по-английски <mark>без страха</mark></h1><p class="lead">Живые занятия в мини-группах, понятные цели и домашние задания, которые не отнимают вечера.</p>
+<div class="cta"><a class="btn" href="#signup">Записаться на пробный урок</a><a class="btn o" href="#prices">Подобрать программу</a></div>
+<div class="mini"><span>Мини-группы</span><span>Гибкий график</span><span>Записи уроков</span></div></div>
+<div class="art"><div class="blobb"></div><div class="big">A</div>
+<div class="card a1"><small>Прогресс недели</small><b>4 урока</b><div class="lines"><i></i><i></i></div></div>
+<div class="card a2"><div class="av"><span></span><span></span><span></span></div><small style="color:var(--mut)">Группа · пример</small></div>
+<div class="card a3"><b>Hello! 👋</b><div class="lines"><i></i><i></i><i></i></div></div></div></section></div>
+
+<section class="sec bl" id="how"><div class="w"><h2>Почему у нас удобно учиться</h2><p class="sub">Четыре принципа, на которых строятся занятия.</p>
+<div class="g4"><div class="f"><div class="e">💬</div><h3>Больше речи</h3><p>Основное время урока вы говорите сами.</p></div><div class="f"><div class="e">🎯</div><h3>Чёткая цель</h3><p>План обучения строится под вашу задачу.</p></div><div class="f"><div class="e">🕒</div><h3>Свой график</h3><p>Выбираете время из расписания групп.</p></div><div class="f"><div class="e">🎧</div><h3>Записи уроков</h3><p>Пропустили занятие — посмотрите запись.</p></div></div></div></section>
+
+<section class="sec" id="prices"><div class="w" id="programs"><h2>Программы</h2><p class="sub">Цены ниже — концепт, показывают, как оформляется блок.</p>
+<div class="prog"><div class="pr a"><span class="t">Для старта</span><h3>Разговорный</h3><p>Свободное общение в повседневных ситуациях.</p><b>от 3 900 ₽/мес · концепт</b></div>
+<div class="pr b"><span class="t">Для работы</span><h3>Бизнес-английский</h3><p>Письма, переговоры, презентации.</p><b>от 5 200 ₽/мес · концепт</b></div>
+<div class="pr c"><span class="t">Для поездок</span><h3>Английский в путешествии</h3><p>Быстрый курс с нужными фразами.</p><b>от 2 800 ₽/мес · концепт</b></div></div></div></section>
+
+<section class="sec bl"><div class="w"><h2>Как начать</h2><p class="sub">Четыре простых шага.</p>
+<div class="st"><div><h3>Заявка</h3><p>Оставляете контакты.</p></div><div><h3>Тест уровня</h3><p>Короткое задание онлайн.</p></div><div><h3>Пробный урок</h3><p>Знакомство с преподавателем.</p></div><div><h3>Группа</h3><p>Выбираем программу и график.</p></div></div></div></section>
+
+<section class="sec"><div class="w"><h2>Отзывы учеников</h2><div class="ph">Здесь будут реальные отзывы. В концепт-макете блок оставлен пустым: отзывы не выдумываются.</div></div></section><section class="sec bl" id="faq"><div class="w" style="max-width:860px"><h2>Частые вопросы</h2><div class="faq"><details><summary>Нужен ли определённый уровень?</summary><p>Нет, уровень определяем на коротком тесте и подбираем группу.</p></details><details><summary>Что, если пропущу урок?</summary><p>Запись урока остаётся в личном кабинете (пример формулировки).</p></details><details><summary>Сколько человек в группе?</summary><p>Состав мини-группы задаёт школа; в концепт цифра не указывается.</p></details></div></div></section>
+
+<div class="w" id="signup"><div class="cta2"><div><h2>Попробуйте первый урок</h2><p>Оставьте заявку — подберём группу и время.</p></div><a class="btn y" href="#signup" data-toast="Это концепт-макет: запись не отправляется">Записаться</a></div></div>
+<footer><div class="w"><span>© Макет «Слово» · вымышленная школа</span><span>концепт · макет для портфолио</span></div></footer>
+<div class="toast" id="toast" role="status"></div><script src="script.js"></script></body></html>

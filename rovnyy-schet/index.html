@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>концепт · Лендинг услуги «Ровный счёт»</title>
+<meta name="description" content="Концепт-лендинг для портфолио: бухгалтерское сопровождение самозанятых. Вымышленный бренд.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-bar"><b>концепт</b> учебная работа для портфолио<span class="long"> · бренд вымышленный, тексты и цены — образец</span></div>
+
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="logo" href="#top"><span class="logo__mark">Р</span> Ровный счёт</a>
+    <nav class="nav__links" id="menu">
+      <a href="#problems">Задачи</a><a href="#plans">Тарифы</a><a href="#steps">Как работаем</a><a href="#faq">Вопросы</a>
+    </nav>
+    <a class="btn btn--sm" href="#form">Оставить заявку</a>
+    <button class="burger" aria-label="Меню" onclick="document.getElementById('menu').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero__in">
+    <div class="hero__txt">
+      <span class="tag">Бухгалтерия для самозанятых и ИП</span>
+      <h1>Налоги и отчётность <em>без нервов</em> и ночных гуглений</h1>
+      <p class="lead">Берём на себя учёт, расчёт налогов и сроки платежей. Вы занимаетесь клиентами, а не таблицами.</p>
+      <div class="hero__cta">
+        <a class="btn" href="#form">Получить консультацию</a>
+        <a class="btn btn--ghost" href="#plans">Смотреть тарифы</a>
+      </div>
+      <ul class="ticks">
+        <li>Первая консультация — разбор вашей ситуации</li>
+        <li>Договор и чёткий перечень работ</li>
+        <li>Связь в мессенджере в рабочие дни</li>
+      </ul>
+    </div>
+    <div class="hero__card" aria-hidden="true">
+      <div class="calc">
+        <div class="calc__top"><span>Календарь платежей</span><i>концепт-макет</i></div>
+        <div class="calc__row"><b>Налог</b><span>напоминание за 5 дней</span><em class="ok">настроено</em></div>
+        <div class="calc__row"><b>Отчёт</b><span>подготовим и проверим</span><em class="ok">настроено</em></div>
+        <div class="calc__row"><b>Чеки</b><span>сверка раз в месяц</span><em class="wait">по расписанию</em></div>
+        <div class="calc__bar"><span></span></div>
+        <small>Иллюстрация интерфейса, данных клиентов здесь нет</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="problems">
+  <div class="wrap">
+    <h2>Знакомо?</h2>
+    <p class="sub">Три ситуации, с которыми к нам приходят чаще всего.</p>
+    <div class="grid3">
+      <article class="card"><div class="ico">1</div><h3>Не понятно, какой режим выбрать</h3><p>Сравним варианты под ваш доход и вид деятельности и объясним простыми словами.</p></article>
+      <article class="card"><div class="ico">2</div><h3>Страшно пропустить срок</h3><p>Ставим напоминания и сами готовим документы заранее, чтобы платежи не застали врасплох.</p></article>
+      <article class="card"><div class="ico">3</div><h3>Нет времени на отчёты</h3><p>Передаёте данные в удобном формате — остальное считаем и оформляем мы.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--tint" id="plans">
+  <div class="wrap">
+    <h2>Тарифы</h2>
+    <p class="sub">Цены ниже — <b>концепт</b>, показывают, как оформляется блок. Реальные условия задаёт заказчик сайта.</p>
+    <div class="plans">
+      <article class="plan">
+        <h3>Старт</h3><div class="price"><span data-p="1500">1 500</span> ₽<small>/мес · концепт</small></div>
+        <ul><li>Консультация по режиму</li><li>Календарь платежей</li><li>Ответы в мессенджере</li></ul>
+        <a class="btn btn--ghost" href="#form" data-plan="Старт">Выбрать</a>
+      </article>
+      <article class="plan plan--hot">
+        <span class="flag">Чаще выбирают</span>
+        <h3>Сопровождение</h3><div class="price"><span data-p="4000">4 000</span> ₽<small>/мес · концепт</small></div>
+        <ul><li>Всё из тарифа «Старт»</li><li>Расчёт налогов</li><li>Подготовка отчётности</li><li>Сверка чеков раз в месяц</li></ul>
+        <a class="btn" href="#form" data-plan="Сопровождение">Выбрать</a>
+      </article>
+      <article class="plan">
+        <h3>Под ключ</h3><div class="price"><span>по запросу</span><small>· концепт</small></div>
+        <ul><li>Учёт «с нуля»</li><li>Работа с несколькими счетами</li><li>Личный бухгалтер</li></ul>
+        <a class="btn btn--ghost" href="#form" data-plan="Под ключ">Обсудить</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="steps">
+  <div class="wrap">
+    <h2>Как мы работаем</h2>
+    <ol class="steps">
+      <li><b>Заявка</b><span>Оставляете контакты и коротко описываете задачу.</span></li>
+      <li><b>Разбор</b><span>Созвон или переписка: уточняем детали и цели.</span></li>
+      <li><b>Договор</b><span>Фиксируем объём работ, сроки и стоимость.</span></li>
+      <li><b>Сопровождение</b><span>Работаем по календарю и сообщаем о каждом шаге.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec--tint">
+  <div class="wrap">
+    <h2>Отзывы клиентов</h2>
+    <div class="ph">Здесь будут реальные отзывы заказчика. В концепт-версии блок оставлен пустым намеренно: отзывы не выдумываются.</div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap narrow">
+    <h2>Частые вопросы</h2>
+    <div class="faq">
+      <details><summary>С чего начать работу?</summary><p>С заявки на сайте. Мы свяжемся и уточним, что нужно именно вам.</p></details>
+      <details><summary>Нужно ли передавать пароли от банка?</summary><p>Нет, мы работаем с выписками и документами, которые вы присылаете сами.</p></details>
+      <details><summary>Можно ли сменить тариф?</summary><p>Да, тариф можно изменить со следующего расчётного периода.</p></details>
+      <details><summary>Как проходит связь?</summary><p>В мессенджере и по почте в рабочие дни; срочные вопросы — по телефону.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--dark" id="form">
+  <div class="wrap form-wrap">
+    <div>
+      <h2>Оставьте заявку</h2>
+      <p class="sub">Ответим в рабочее время. Это концепт-форма: данные никуда не отправляются.</p>
+    </div>
+    <form id="lead" novalidate>
+      <label>Имя<input name="name" placeholder="Как к вам обращаться" required></label>
+      <label>Телефон или почта<input name="contact" placeholder="+7 ___ ___-__-__ или mail@example.com" required></label>
+      <label>Тариф<select name="plan"><option>Старт</option><option>Сопровождение</option><option>Под ключ</option></select></label>
+      <label class="chk"><input type="checkbox" name="agree" required> Согласен на обработку персональных данных (концепт-текст)</label>
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="msg" id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in"><span>© Концепт-страница «Ровный счёт» · вымышленный бренд</span><span>Концепт для портфолио</span></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
